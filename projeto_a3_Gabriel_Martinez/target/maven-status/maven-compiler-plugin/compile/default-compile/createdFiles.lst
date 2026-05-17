@@ -1,0 +1,14 @@
+br/com/pratiqueanhembi/repository/UsuarioRepository.class
+br/com/pratiqueanhembi/model/Projeto.class
+br/com/pratiqueanhembi/ui/DesktopApplication.class
+br/com/pratiqueanhembi/repository/ProjetoRepository.class
+br/com/pratiqueanhembi/model/Equipe.class
+br/com/pratiqueanhembi/Main.class
+br/com/pratiqueanhembi/repository/EquipeRepository.class
+br/com/pratiqueanhembi/db/ConexaoBanco.class
+br/com/pratiqueanhembi/model/Usuario.class
+br/com/pratiqueanhembi/model/StatusTarefa.class
+br/com/pratiqueanhembi/model/Tarefa.class
+br/com/pratiqueanhembi/repository/TarefaRepository.class
+br/com/pratiqueanhembi/model/StatusProjeto.class
+br/com/pratiqueanhembi/model/PerfilUsuario.class

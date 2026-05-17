@@ -1,0 +1,14 @@
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/PerfilUsuario.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/ui/DesktopApplication.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/Equipe.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/repository/EquipeRepository.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/repository/TarefaRepository.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/Main.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/db/ConexaoBanco.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/repository/ProjetoRepository.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/Tarefa.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/Projeto.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/Usuario.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/StatusProjeto.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/model/StatusTarefa.java
+/Users/gabrielmartinez/projeto_a3_Gabriel_Martinez/src/main/java/br/com/pratiqueanhembi/repository/UsuarioRepository.java
